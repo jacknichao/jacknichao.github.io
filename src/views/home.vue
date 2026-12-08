@@ -1,5 +1,5 @@
 <template>
-	<p><img src="../assets/chaoni.jpg" style="max-width:15%;min-width:30px;float:right; border-radius: 5%" /></p>
+	<p><img src="@/assets/chaoni.jpg" style="max-width:15%;min-width:30px;float:right; border-radius: 5%" /></p>
 
 	<h1 id="bissyande">Chao Ni, 倪超</h1>
 	<font size="5">
@@ -26,10 +26,14 @@
 	<template v-if="news.length > 0">
 		<h2 id="news">News</h2>
 		<ul>
-			<li v-for="pub in news">
-				<i><img src="../assets/new.png" style="max-width:3.5%;min-width:3.5%; border-radius: 50%"/></i>
+			<li v-for="pub in news" :key="pub.text">
+				<i><img src="@/assets/new.png" style="max-width:3.5%;min-width:3.5%; border-radius: 50%"/></i>
 				{{ pub.text }}
-				<i v-if="pub.award_winning">获奖</i>
+				<!-- <i v-if="pub.award_winning">&nbsp;获奖了</i> -->
+				&nbsp;&nbsp;
+				<i v-if="pub.award_winning"><font color="#A92217"><b>[{{pub.award_winning_title}}]</b></font> 
+				<img src="@/assets/award.png" style="max-width:2.5%;min-width:2.5%; border-radius: 50%"/>
+				</i>
 			</li>
 		</ul>
 	</template>
@@ -41,8 +45,12 @@
 		<template v-if="pub.CCF_grade.length > 0" v-slot:CCF_grade>
 			<i>{{ pub.CCF_grade }}</i> 
 		</template>
+
 		<template v-if="pub.award_winning" v-slot:award_winning>
-			<i>获奖了</i> 
+			&nbsp;&nbsp;
+			<i v-if="pub.award_winning"><font color="#A92217"><b>[{{pub.award_winning_title}}]</b></font> 
+			<img src="@/assets/award.png" style="max-width:2.5%;min-width:2.5%; border-radius: 50%"/>
+			</i>
 		</template>
 	</Publication>
 
@@ -75,7 +83,7 @@
 <script>
 import Intro from "../components/intro.vue";
 import Publication from "@/components/publication.vue";
-function genPublicationObj(short, long, name, authors, comm_authors, year, CCF_grade = "", award_winning = false) {
+function genPublicationObj(short, long, name, authors, comm_authors, year, CCF_grade = "", award_winning = false, award_winning_title = "") {
 	return {
 		"shortPublisher": short,
 		"longPublisher": long,
@@ -84,7 +92,8 @@ function genPublicationObj(short, long, name, authors, comm_authors, year, CCF_g
 		"comm_authors": comm_authors,
 		"year": year,
 		"CCF_grade": CCF_grade,
-		"award_winning": award_winning
+		"award_winning": award_winning,
+		"award_winning_title": award_winning_title
 	}
 }
 function genExpObj(place, start, end, job) {
@@ -101,108 +110,39 @@ export default {
 		return {
 			email: "chaoni@zju.edu.cn",
 			interests: [
-				"AI for Software Engineering: AI Infra, Agent-based Software Engineering",
-				"Software Testing: automatic unit test generation, fuzzing + X",
-				"Software Analytics: automated defect prediction, automated defect localization, and automated defect repair",
-				"Software Security: automated vulnerability detection, automated vulnerability localization, and vulnerability explanation",				
-				"Open Source: open source software supply chain; developer analysis;"
+				"AI for Software Engineering: LLM Training, AI Infra, Agent-based Software Engineering",				
+				"Open Source: Developer Analysis and Measurement; OS Software Supply Chain; "
 			],
 			news: [//首页新闻相关的内容放这里
 			{
+					text:"2026/10: Our one paper was accepted by APSEC'26!",
+					award_winning: true, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "Distinguished Paper Award" //获奖标题，可根据实际情况修改
+				},
+			{
 					text:"2026/06: Our one paper was accepted by TOSEM'26!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
+					award_winning: false, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "" //获奖标题，可根据实际情况修改
 				},
 			{
 					text:"2026/06: Our one paper was accepted by ASE'26!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
+					award_winning: false, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "" //获奖标题，可根据实际情况修改
 				},
 			{
 					text:"2026/05: Our one paper was accepted by TOSEM'26!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
+					award_winning: false, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "" //获奖标题，可根据实际情况修改
 				},
 			{
 					text:"2026/04: Our one paper was accepted by ACL'26!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
+					award_winning: false, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "" //获奖标题，可根据实际情况修改
 				},
 			{
 					text:"2026/03: Our two papers were accepted by FSE'26!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/09: Our three papers were accepted by ASE'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/09: Our two papers were accepted by APSEC'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/09: Our one paper was accepted by EMSE'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/07: Our one paper was accepted by TSE'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/04: Our one paper was accepted by TOSEM'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2025/03: Our one paper was accepted by ISSTA'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2024/10: Our one paper was accepted by ICSE'25!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2024/10: Our one paper was accepted by TOSEM'24!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2024/09: Our two papers were accepted by TSE'24!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2024/07: Our one paper was accepted by ISSTA'24!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-			{
-					text:"2024/01: Our one paper was accepted by FSE'24!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2023/12: Our one paper was accepted by TSE'23!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2023/08: Our two papers were accepted by ASE'23 Industry Challenge (Competition) Track!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2023/07: Our one paper was accepted by FSE'23 Industry Track!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2023/05: Our one paper was accepted by FSE'23!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2022/12: Our one paper was accepted by TOSEM'22!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2022/06: Our one paper was accepted by FSE'22!",
-					award_winning: false //表示是否获奖，获奖的话，可以添加徽章
-				},
-				{
-					text:"2021/12: Our one paper was accepted by TOSEM'21!",
-					award_winning: false
-				},
-				{
-					text:"2020/07: Our one paper was accepted by TSE'20!",
-					award_winning: false
+					award_winning: false, //表示是否获奖，获奖的话，可以添加徽章
+					award_winning_title: "" //获奖标题，可根据实际情况修改
 				},
 			],
 			publications: [
@@ -215,7 +155,19 @@ export default {
 				// 	"地点和时间"
 				// "CCF 等级"
 				// "是否获奖"
+				// "奖项名称"
 				// ),
+				genPublicationObj(
+					"APSEC'26",
+					confs.APSEC,
+					"Code-Aware Prediction of GitHub Issue Resolution Difficulty via Localized Heterogeneous Graph Learning",
+					["Xinchen Zhong", "Xin Yin", "Xinrui Li", "Chao Ni"],
+					["Chao Ni"],
+					"April 2025",
+					"[CCF-C]", 
+					true,
+					"Distinguished Paper Award",
+				),
 				genPublicationObj(
 					"TOSEM'25",
 					confs.TOSEM,
@@ -224,7 +176,8 @@ export default {
 					[""],
 					"April 2025",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"ISSTA'25",
@@ -234,8 +187,10 @@ export default {
 					[""],
 					"March 2025",
 					"[CCF-A]", 
-					false, 
-				),
+					false,
+					"",
+				)
+				,
 				genPublicationObj(
 					"ICSE'25",
 					confs.ICSE,
@@ -244,7 +199,8 @@ export default {
 					[""],
 					"October 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TOSEM'24",
@@ -254,7 +210,8 @@ export default {
 					[""],
 					"October 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TSE'24",
@@ -264,7 +221,8 @@ export default {
 					[""],
 					"September 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TSE'24",
@@ -274,7 +232,8 @@ export default {
 					["Chao Ni"],
 					"September 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"ISSTA'24",
@@ -284,7 +243,8 @@ export default {
 					[""],
 					"July 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"FSE'24",
@@ -294,7 +254,8 @@ export default {
 					[""],
 					"Jan 2024",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TSE'23",
@@ -304,7 +265,8 @@ export default {
 					[""],
 					"Dec 2023",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"FSE'23",
@@ -314,7 +276,8 @@ export default {
 					["Xin Xia"],
 					"May 2023",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TOSEM'22",
@@ -324,7 +287,8 @@ export default {
 					["Yuming Zhou"],
 					"Dec 2022",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"FSE'22",
@@ -334,7 +298,8 @@ export default {
 					["Xin Xia"],
 					"June 2022",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TOSEM'21",
@@ -344,7 +309,8 @@ export default {
 					["Xin Xia"],
 					"December 2021",
 					"[CCF-A]", 
-					false, 
+					false,
+					"",
 				),
 				genPublicationObj(
 					"TSE'20",
@@ -354,11 +320,12 @@ export default {
 					["Qing Gu"],
 					"July 2020",
 					"[CCF-A]",
-					false
+					false,
+					""
 				),
 			],
 			awards: [
-				// "fjdak",
+				"APSEC 2026 Distinguished Paper Award",
 				// "fj;ladfl"
 			],
 			experiences: [
