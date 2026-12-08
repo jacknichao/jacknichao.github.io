@@ -175,8 +175,8 @@ export default {
 							title: "Improving the Ability of Pre-trained Language Model by Imparting Large Language Model's Experience.",
 							authors: ["Xin Yin", "Chao Ni",  "Xinrui Li", "Xiaohu Yang"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/jss.2025.112744.pdf",
+							doi: "https://doi.org/10.1016/j.jss.2025.112744",
 							CCF_grade: "(CCF-B)",
 							award_winning: false
 						},
@@ -187,8 +187,8 @@ export default {
 							title: "JUnitGenie: A Framework for Path-Sensitive Unit Test Generation with Large Language Models",
 							authors: ["Dianshu Liao", "Xin Yin", "Shidong Pan", "Chao Ni", "Zhenchang Xing", "Xiaoyu Sun"],
 							corresponding_authors: [""],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/icse26-demos-p10.pdf",
+							doi: "https://doi.org/10.1145/3774748.3787600",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -199,8 +199,8 @@ export default {
 							title: "Enhancing LLM's Ability to Generate More Repository-Aware Unit Tests Through Precise Context Injection",
 							authors: ["Xin Yin", "Chao Ni", "Xinrui Li", "Liushan Chen", "Guojun Ma", "Xiaohu Yang"],
 							corresponding_authors: ["Chao Ni"],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/ase25-p342.pdf",
+							doi: "https://doi.org/10.1109/ASE63991.2025.00058",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -211,8 +211,8 @@ export default {
 							title: "Navigating the Labyrinth: Path-Sensitive Unit Test Generation with Large Language Models",
 							authors: ["Dianshu Liao", "Xin Yin", "Shidong Pan", "Chao Ni", "Zhenchang Xing", "Xiaoyu Sun"],
 							corresponding_authors: [""],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/ase25-p410.pdf",
+							doi: "https://doi.org/10.1109/ASE63991.2025.00063",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -223,8 +223,8 @@ export default {
 							title: "PrefGen: A Preference-Driven Methodology for Secure Yet Gas-Efficient Smart Contract Generation",
 							authors: ["Zhiyuan Peng", "Xin Yin", "Zijie Zhou", "Chenhao Ying", "Chao Ni", "Yuan Luo"],
 							corresponding_authors: [""],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/ase25-p220.pdf",
+							doi: "https://doi.org/10.1109/ASE63991.2025.00034",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -235,21 +235,21 @@ export default {
 							title: "Reliable Code Generation with Test Case Prioritization and Cognitive Validation",
 							authors: ["Lingyun Huang", "Xin Yin", "Xinrui Li", "Chao Ni"],
 							corresponding_authors: ["Chao Ni"],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/apsec25-p35.pdf",
+							doi: "https://doi.org/10.1109/APSEC66846.2025.00021",
 							CCF_grade: "(CCF-C)",
 							award_winning: false
 						},
 						
-						{
-							id: "C21",
+							{
+								id: "C21",
 							short: "APSEC",
 							long: confs["APSEC"],
 							title: "Enhancing Commit Classification for Software Maintenance with Adversarial Learning",
 							authors: ["Xinrui Li", "Xin Yin", "Chao Ni"],
 							corresponding_authors: ["Chao Ni"],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/apsec25-p33.pdf",
+							doi: "https://doi.org/10.1109/APSEC66846.2025.00020",
 							CCF_grade: "(CCF-C)",
 							award_winning: false
 						},
@@ -261,7 +261,7 @@ export default {
 							authors: ["Chao Ni", "Xin Yin", "Liyu Shen", "Shaohua Wang"],
  							corresponding_authors: ["Chao Ni"],
 							pdf: "./pdf/EMSE-D-25-00073.pdf",
-							doi: "",
+							doi: "https://doi.org/10.1007/s10664-025-10734-x",
 							CCF_grade: "(CCF-B)",
 							award_winning: false
 						},
@@ -284,8 +284,8 @@ export default {
 							title: "A Cascaded Pipeline for Self-Directed, Model-Agnostic Unit Test Generation via LLMs",
 							authors: ["Chao Ni","Xiaoya Wang","Xin Yin", "Liushan Chen","Guojun Ma"],
 							corresponding_authors: [""],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/issre25-p172.pdf",
+							doi: "https://doi.org/10.1109/ISSRE66568.2025.00037",
 							CCF_grade: "(CCF-B)",
 							award_winning: false
 						},
@@ -329,11 +329,11 @@ export default {
 							id: "C18",
 							short: "ICPC",
 							long: confs["ICPC"],
-							title: "Sonar: Detecting Logic Bugs in DBMS through Generating Semantic-aware Non-Optimizing Query",
+							title: "Sembug: Detecting Logic Bugs in DBMS through Generating Semantic-aware Non-Optimizing Query",
 							authors: ["Shiyang Ye", "Chao Ni", "Jue Wang", "Qianqian Pang", "Xinrui Li", "Xiaodan Xu"],
 							corresponding_authors: ["Chao Ni"],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/icpc25-p34.pdf",
+							doi: "https://doi.org/10.1109/ICPC66645.2025.00021",
 							CCF_grade: "(CCF-B)",
 							award_winning: false
 						}
@@ -349,8 +349,8 @@ export default {
 							title: "What You See Is What You Get: Attention-based Self-guided Automatic Unit Test Generation",
 							authors: ["Xin Yin", "Chao Ni", "Xiaodan Xu", "Xiaohu Yang"],
 							corresponding_authors: ["Chao Ni"],
-							pdf: "",
-							doi: "",
+							pdf: "./pdf/ICSE55347.2025.00105.pdf",
+							doi: "https://doi.org/10.1109/ICSE55347.2025.00105",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -361,7 +361,7 @@ export default {
 							title: "Distinguishing LLM-generated from Human-written Code by Contrastive Learning",
 							authors: ["Xiaodan Xu", "Chao Ni", "Xinrong Guo", "Shaoxuan Liu", "Xiaoya Wang", "Kui Liu", "Xiaohu Yang"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: "",
+							pdf: "./pdf/TOSEM-2023-0376.pdf",
 							doi: "https://doi.org/10.1145/3705300",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
