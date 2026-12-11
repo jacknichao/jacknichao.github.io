@@ -94,8 +94,8 @@ export default {
 							title: "Breaking Waiting: Accelerating Android GUI Testing via Widget Readiness Analysis",
 							authors: ["Xinrui Li", "Xin Yin", "Chao Ni", "Xiaohua Xin", "Carolyn Sun", "Jue Wang", "Xiaohu Yang"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/tosem26-breakwaiting.pdf",
+							doi: "https://doi.org/10.1145/3844728",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -106,8 +106,8 @@ export default {
 							title: "AEG-Edit: Bridging API Evolution and Code Semantics for Accurate API Usage in Code Generation",
 							authors: ["Yitong Lin", "Haoye Tian", "Dehai Zhao", "Chao Ni", "Xiaohu Yang", "Xiaoxue Ren"],
  							corresponding_authors: [""],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/ase26-p2449.pdf",
+							doi: "https://doi.org/10.1145/3832783.3834415",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -118,8 +118,8 @@ export default {
 							title: "Hunk-Constrained DPO: Segment-Level Optimization for Secure and Correct LLM Code Generation",
 							authors: ["Qianshuo Huang", "Xin Yin", "Xinrui Li", "Chao Ni"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/tosem26-dpo.pdf",
+							doi: "https://doi.org/10.1145/3816250",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						},
@@ -130,8 +130,8 @@ export default {
 							title: "RepoDistill: Distilling Repository Knowledge through Compression-Aware Budget Allocation and Policy Optimization",
 							authors: ["Xin Yin", "Zixiang Ding", "Yiang Zhang", "Qiang Wang", "Rui Wang", "Chao Ni", "Zhe Cui"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/2026.findings-acl.217.pdf",
+							doi: "https://doi.org/10.18653/v1/2026.findings-acl.217",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						}
@@ -143,8 +143,8 @@ export default {
 							title: "Aligning with Human Coding Preferences for Improving Code Generation",
 							authors: ["Xin Yin", "Chao Ni", "Xiaohu Yang"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/fse26-p194.pdf",
+							doi: "https://doi.org/10.1145/3808113",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						}
@@ -157,8 +157,8 @@ export default {
 							title: "Adaptive Mutation Scheduling with Deep Reinforcement Learning for Smart Contract Fuzzing",
 							authors: ["Qianqian Pang", "Xin Yin", "Tingting Bi","Lingfeng Bao", "Chao Ni", "Xiaohu Yang"],
  							corresponding_authors: ["Chao Ni"],
-							pdf: ".",
-							doi: "",
+							pdf: "./pdf/fse26-p273.pdf",
+							doi: "https://doi.org/10.1145/3808121",
 							CCF_grade: "(CCF-A)",
 							award_winning: false
 						}
